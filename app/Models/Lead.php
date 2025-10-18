@@ -1,0 +1,1 @@
+<?php // Lead model placeholder ?>
